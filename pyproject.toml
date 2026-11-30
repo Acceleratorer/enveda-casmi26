@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "enveda-casmi26"
+version = "0.1.0"
+description = "Reproducible CASMI 2026 inference and evaluation harness"
+requires-python = ">=3.10"
+dependencies = ["numpy>=2.0", "pandas>=2.2"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q tests"

@@ -1,0 +1,30 @@
+# Python and local tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.egg-info/
+
+# Kaggle credentials, caches, data, and generated outputs
+.env
+.kaggle/
+data/
+input/
+outputs/
+submissions/
+*.parquet
+*.npz
+*.npy
+*.pt
+*.pth
+*.pkl
+submission.csv
+log/*.log
+log/*.json
+log/*.csv
+log/*.parquet
+log/kaggle-output/
+
+# Research downloads and temporary source extraction
+_research/
+*.tmp
