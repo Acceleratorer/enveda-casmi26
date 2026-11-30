@@ -125,7 +125,8 @@ def validate_submission(frame: Any, sample: Any, topn: int = 25) -> None:
     required = {"molecule_id", "smiles"}
     if set(getattr(frame, "columns", ())) != required:
         raise AssertionError(f"submission columns must be exactly {sorted(required)}")
-    if set(getattr(sample, "columns", ())) != {"molecule_id"}:
+    sample_columns = set(getattr(sample, "columns", ()))
+    if "molecule_id" not in sample_columns:
         raise AssertionError("sample must contain molecule_id")
     if len(frame) != len(sample):
         raise AssertionError("row count mismatch")
