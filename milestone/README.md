@@ -6,8 +6,8 @@
 | Public parent-spectrum notebook | Public kernel `ishankarnick/casmi26-lb-0-512-parent-spectrum-evidence` | reproducible baseline |
 | Virtual natural-product tier | Public kernel `rishabhbafnaiiitd/casmi-2026-sota-0-518-virtual-tier-consensus` | current candidate |
 | Local contract harness | `tests/` and `evals/validate_submission.py` | complete |
-| Kaggle account submission | Run after kernel smoke and scoring rerun | pending |
-| GitHub PR and merge | Repository workflow | pending |
+| Kaggle account submission | Run after kernel smoke and scoring rerun | pending: kernel still running |
+| GitHub PR and merge | PR #1, CI tests + compile checks | complete |
 
 ## Next experiments
 
