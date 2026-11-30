@@ -36,3 +36,9 @@ def test_validate_submission_checks_alignment_and_cardinality():
     invalid.loc[0, "smiles"] = "CCO"
     with pytest.raises(AssertionError):
         validate_submission(invalid, sample)
+
+
+def test_validate_submission_accepts_kaggle_sample_with_smiles_column():
+    sample = pd.DataFrame({"molecule_id": ["a", "b"], "smiles": ["", ""]})
+    valid = pd.DataFrame({"molecule_id": ["a", "b"], "smiles": [exact25("CCO"), exact25("CCN")]})
+    validate_submission(valid, sample)
