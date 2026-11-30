@@ -36,6 +36,9 @@ The current candidate is `accelra/casmi26-top1-candidate-v1`. The candidate
 inherits public dataset/model pins from its source notebook and is kept separate
 from the legacy script so ablations can be measured cleanly.
 
+GitHub verification is enabled in `.github/workflows/verify.yml`; PR #1 passed
+the test and compile checks and was merged into `main`.
+
 ## Reproducibility rules
 
 Do not commit Kaggle credentials, competition parquet files, checkpoints, or
