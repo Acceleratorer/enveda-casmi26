@@ -11,5 +11,8 @@ python evals/validate_submission.py path\to\submission.csv path\to\sample_submis
 ```
 
 For a Kaggle execution, inspect the kernel log and copy the generated
-`submission.csv` into a staging directory before validating it. Do not commit
+`submission.csv` into a staging directory before validating it. The visible
+kernel smoke run intentionally processes only 12 molecules, so it is a
+plumbing check and must not be submitted as a full competition prediction.
+Submit the code kernel version for the hidden rerun instead. Do not commit
 competition data or generated submissions.
