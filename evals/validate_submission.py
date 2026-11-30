@@ -4,10 +4,13 @@ from __future__ import annotations
 
 import argparse
 import json
+import sys
 from pathlib import Path
 
 import pandas as pd
 
+# Keep the documented direct script invocation working from the repository root.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from module.casmi_utils import validate_submission
 
 
