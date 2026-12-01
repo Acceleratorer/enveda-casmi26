@@ -1,9 +1,9 @@
 {
   "kernel": "accelra/casmi26-forward-isomer-candidate",
   "version": 2,
-  "checked_utc": "2026-12-01T14:35:29.1038388Z",
-  "worker_status": "QUEUED",
+  "checked_utc": "2026-12-01T16:51:14Z",
+  "worker_status": "RUNNING",
   "competition_submission": "not_submitted",
   "remaining_submission_slots": 2,
-  "note": "Waiting for Kaggle GPU queue; v1 was saved no-run and v2 was pushed to execute."
+  "note": "Kaggle status transitioned from QUEUED to RUNNING; output is not available yet."
 }
