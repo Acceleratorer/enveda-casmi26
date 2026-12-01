@@ -1,0 +1,21 @@
+{
+  "kernel": "accelra/casmi26-forward-isomer-candidate",
+  "version": 2,
+  "worker_status": "COMPLETE",
+  "checked_utc": "2026-12-01T17:13:42Z",
+  "execution_receipt": {
+    "mode": "submission",
+    "is_full_run": false,
+    "processed_molecules": 12,
+    "candidate_promotion_fix": true
+  },
+  "output": {
+    "file": "submission.csv",
+    "rows": 400,
+    "rows_with_25_candidates": 12,
+    "rows_with_short_lists": 388,
+    "sha256": "A7844463A99AF16F857C255009A93E8C8C59FE0208F665CB584234BC3B8C1E9F",
+    "contract": "invalid_for_submission"
+  },
+  "decision": "Do not submit: Kaggle output is a visible smoke artifact, not a full hidden prediction."
+}
