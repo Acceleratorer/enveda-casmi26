@@ -15,7 +15,8 @@ returns `COMPLETE` with a score.
 ## Current account evidence
 
 - Frozen verified baseline: submission `59162264`, public score `0.488`.
-- Pending account submissions: `59198715`, `59207535`, `59208321`.
+- Verified account improvements: `59198715` scored `0.512`; `59213344` is pending.
+- Other pending account submissions: `59207535`, `59208321`.
 - Public leaderboard snapshot at the poll: top score `0.573`.
 
 ## Next safe experiment

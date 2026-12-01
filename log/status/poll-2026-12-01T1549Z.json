@@ -1,0 +1,11 @@
+{
+  "polled_utc": "2026-12-01T15:49:20Z",
+  "competition": "enveda-CASMI26-molecule-id-mass-spectra",
+  "refs": [
+    {"ref": 59208321, "status": "PENDING", "public_score": null},
+    {"ref": 59207535, "status": "PENDING", "public_score": null},
+    {"ref": 59198715, "status": "COMPLETE", "public_score": 0.512}
+  ],
+  "verified_baseline": {"submission_ref": 59162264, "public_score": 0.488},
+  "note": "Parent-spectrum candidate is now a verified improvement; rank was not exposed by the submissions endpoint."
+}

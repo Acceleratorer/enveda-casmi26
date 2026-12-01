@@ -1,0 +1,16 @@
+{
+  "kernel": "accelra/casmi26-overlay-ice-gl-candidate",
+  "version": 2,
+  "pushed_utc": "2026-12-01T15:42:56Z",
+  "worker_status": "COMPLETE",
+  "completed_utc": "2026-12-01T15:49:20Z",
+  "competition_submission": 59213344,
+  "source_version": 1,
+  "output": {
+    "rows": 400,
+    "candidates_per_row": 25,
+    "sha256": "D346F8ACC18D133A653717BDE30D954E15A556C7B96BBD1DC13D0D9808413EB8",
+    "diagnostics": "formula_consensus; 400 changed lists; 0 changed leaders"
+  },
+  "note": "Execution completed; submission was made through the code-kernel path after local contract validation."
+}
