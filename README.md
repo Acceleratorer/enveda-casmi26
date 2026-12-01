@@ -5,7 +5,7 @@ identification competition](https://www.kaggle.com/competitions/enveda-CASMI26-m
 
 ## What is here
 
-- `kaggle/` — frozen public 0.512 baseline, current 0.518+ virtual-tier
+- `kaggle/` — frozen public 0.512 baseline, public 0.518+ virtual-tier
   candidate, and Kaggle metadata/scripts.
 - `module/` — small deterministic helpers used by local checks.
 - `tests/` — unit tests for mass conversion, rank fusion, and submission shape.
@@ -32,12 +32,13 @@ The vendored Kaggle CLI is used so the workflow is reproducible on this machine:
 .\scripts\check_kaggle.ps1
 ```
 
-The current candidate is `accelra/casmi26-top1-candidate-v1`. The candidate
-inherits public dataset/model pins from its source notebook and is kept separate
-from the legacy script so ablations can be measured cleanly.
+The first private candidate (`accelra/casmi26-top1-candidate-v1` v2) scored
+`0.488` at rank `2,159 / 6,408`. Two public-kernel candidates are currently in
+Kaggle's scoring queue: parent-spectrum ref `59198715` and ICE+GL ref
+`59207535`. Their status receipts live under `log/status/`.
 
-GitHub verification is enabled in `.github/workflows/verify.yml`; PR #1 passed
-the test and compile checks and was merged into `main`.
+GitHub verification is enabled in `.github/workflows/verify.yml`; PRs #1–#12
+were merged into `main`.
 
 ## Reproducibility rules
 
