@@ -1,0 +1,30 @@
+{
+  "polled_utc": "2026-12-01T13:49:21.0271795Z",
+  "competition": "enveda-CASMI26-molecule-id-mass-spectra",
+  "refs": [
+    {
+      "status": "PENDING",
+      "private_score": null,
+      "public_score": null,
+      "ref": 59208321
+    },
+    {
+      "status": "PENDING",
+      "private_score": null,
+      "public_score": null,
+      "ref": 59207535
+    },
+    {
+      "status": "PENDING",
+      "private_score": null,
+      "public_score": null,
+      "ref": 59198715
+    }
+  ],
+  "leaderboard": {
+    "top_public_score": 0.573,
+    "top_public_team": "pjmathematician",
+    "top_public_submission_utc": "2026-12-01T00:09:58.470000",
+    "note": "CLI still exposes the three refs as PENDING; no verified candidate promotion."
+  }
+}
