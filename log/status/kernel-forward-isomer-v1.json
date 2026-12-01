@@ -1,0 +1,13 @@
+{
+  "kernel": "accelra/casmi26-forward-isomer-candidate",
+  "version": 1,
+  "saved_utc": "2026-12-01T14:20:08.4530511Z",
+  "run_status": "NOT_RUN",
+  "competition_submission": "not_submitted",
+  "source": "mathleteutd/casmi26-parent-spectra-forward-model-isomers",
+  "additions": [
+    "linked-neighbour analogue candidates at rank 3+",
+    "ICEBERG/GLACIER final same-formula isomer rerank"
+  ],
+  "reason": "Prepared while refs 59198715, 59207535, 59208321 remain PENDING"
+}
