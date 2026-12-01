@@ -1,15 +1,27 @@
 {
   "kernel": "accelra/casmi26-top1-candidate-v1",
   "kernel_version": 2,
-  "status": "PENDING",
-  "note": "Code competition hidden rerun accepted; public score not returned yet.",
-  "checked_utc": "2026-11-30T16:32:15.3619936Z",
+  "status": "COMPLETE",
+  "note": "Code competition hidden rerun scored by Kaggle.",
+  "checked_utc": "2026-12-01T08:35:00Z",
   "submission_ref": 59162264,
-  "public_score": null,
+  "public_score": 0.488,
+  "private_score": null,
+  "leaderboard_rank": 2159,
+  "leaderboard_entries": 6408,
+  "leaderboard_snapshot": "log/leaderboard-2026-12-01/enveda-CASMI26-molecule-id-mass-spectra-publicleaderboard-2026-12-01T08_33_11.csv",
   "leaderboard_reference": {
-    "top_public_score": 0.569,
+    "top_public_score": 0.573,
     "source": "kaggle competitions leaderboard --show --public",
-    "observed_utc": "2026-11-30T16:16:00Z",
-    "meaning": "reference only; not the candidate score"
+    "observed_utc": "2026-12-01T08:33:11Z",
+    "meaning": "current public leaderboard top score"
+  },
+  "local_smoke_artifact": {
+    "path": "log/kaggle-output/submission.csv",
+    "sha256": "FA2B569DEDCE6BE6B72DED5EDCA1FDD4BC83FE80DEAF5EA174E21637B2114B06",
+    "rows": 400,
+    "rows_with_25_candidates": 12,
+    "rows_with_short_lists": 388,
+    "meaning": "smoke output only; not the hidden scored file"
   }
 }
