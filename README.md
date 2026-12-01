@@ -34,8 +34,9 @@ The vendored Kaggle CLI is used so the workflow is reproducible on this machine:
 The first private candidate (`accelra/casmi26-top1-candidate-v1` v2) scored
 `0.488` at rank `2,159 / 6,408`. The verified parent-spectrum reproduction
 later scored `0.512` (ref `59198715`). Current account refs `59213344`,
-`59208321`, and `59207535` are pending; the forward-isomer kernel remains in
-the Kaggle GPU queue. The current public leaderboard top is `0.573`.
+`59208321`, and `59207535` are pending; the forward-isomer v2 kernel completed
+as a smoke run only and was not submitted. The current public leaderboard top
+is `0.573`.
 Receipts live under `log/status/`.
 
 GitHub verification is enabled in `.github/workflows/verify.yml`; PRs #1–#19
