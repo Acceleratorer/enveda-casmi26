@@ -8,11 +8,11 @@
 | Local contract harness | `tests/` and `evals/validate_submission.py` | complete |
 | Kaggle account submission | Code submission ref `59162264` from kernel v2; Kaggle public score `0.488`, rank `2,159 / 6,408` | verified, below top `0.573` |
 | Parent-spectrum submission | Ref `59198715`, kernel `ishankarnick/casmi26-lb-0-512-parent-spectrum-evidence` v1 | verified public `0.512`, complete (polled 2026-12-01 15:49 UTC) |
-| Linked-analogues submission | Ref `59208321`, kernel `jtheyogi/enveda-casmi26-apex-v2450-linked-analogues-0523` v1 | pending score (polled 2026-12-01 13:49 UTC) |
-| ICE+GL submission | Ref `59207535`, kernel `kozykappa/casmi26-0-514-exp355-ice-gl-guarded-h1n1` v1 | pending score (polled 2026-12-01 13:49 UTC) |
+| Linked-analogues submission | Ref `59208321`, kernel `jtheyogi/enveda-casmi26-apex-v2450-linked-analogues-0523` v1 | pending score (polled 2026-12-01 16:00 UTC) |
+| ICE+GL submission | Ref `59207535`, kernel `kozykappa/casmi26-0-514-exp355-ice-gl-guarded-h1n1` v1 | pending score (polled 2026-12-01 16:00 UTC) |
 | Overlay ICE/GL candidate | Kernel `accelra/casmi26-overlay-ice-gl-candidate` v1 | saved no-run, not submitted; author-reported 0.516e remains unverified |
 | Overlay ICE/GL submission | Ref `59213344`, kernel `accelra/casmi26-overlay-ice-gl-candidate` v2 | pending score; local 400×25 contract passed |
-| GitHub PR and merge | PRs #1–#14, checks passed where reported and merged | complete |
+| GitHub PR and merge | PRs #1–#19, checks passed where reported and merged | complete |
 
 ## Next experiments
 

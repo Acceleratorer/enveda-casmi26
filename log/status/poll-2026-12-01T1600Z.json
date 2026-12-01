@@ -1,0 +1,16 @@
+{
+  "polled_utc": "2026-12-01T16:00:54Z",
+  "competition": "enveda-CASMI26-molecule-id-mass-spectra",
+  "refs": [
+    {"ref": 59213344, "status": "PENDING", "public_score": null},
+    {"ref": 59208321, "status": "PENDING", "public_score": null},
+    {"ref": 59207535, "status": "PENDING", "public_score": null},
+    {"ref": 59198715, "status": "COMPLETE", "public_score": 0.512}
+  ],
+  "kernels": {
+    "accelra/casmi26-forward-isomer-candidate": "QUEUED",
+    "accelra/casmi26-overlay-ice-gl-candidate": "COMPLETE"
+  },
+  "leaderboard_top_public_score": 0.573,
+  "remaining_submission_slots_today": 1
+}
