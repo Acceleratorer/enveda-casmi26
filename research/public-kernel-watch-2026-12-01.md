@@ -10,6 +10,7 @@ returns `COMPLETE` with a score.
 | ICE + GL + 78 arms | [alexchilton/casmi26-0-514-what-moved-the-board-78-arms](https://www.kaggle.com/alexchilton/casmi26-0-514-what-moved-the-board-78-arms) | 0.514 | Provides an auditable evidence stack with ICE/GL artifacts and fragmentation rescoring. |
 | Dual-neural + physical isomer | [ozertuu/0-509-casmi26-dual-neural-physical-isomer](https://www.kaggle.com/ozertuu/0-509-casmi26-dual-neural-physical-isomer) | 0.509+ | Combines neural retrieval with physical feasibility and isomer reranking. |
 | Forward-model isomer rerank | [mizeroluckygall/casmi26-0-511-forward-model-isomer-rerank](https://www.kaggle.com/mizeroluckygall/casmi26-0-511-forward-model-isomer-rerank) | 0.511+ | A focused ablation target for testing isomer reranking independently. |
+| Formula overlay then ICE/GL | [kozykappa/casmi26-0516-e-overlay-then-ice-gl-isomer-fusion](https://www.kaggle.com/kozykappa/casmi26-0516-e-overlay-then-ice-gl-isomer-fusion) | 0.516e | Candidate packaged as `accelra/casmi26-overlay-ice-gl-candidate` v1; title score remains unverified. |
 
 ## Current account evidence
 

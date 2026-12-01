@@ -5,8 +5,7 @@ identification competition](https://www.kaggle.com/competitions/enveda-CASMI26-m
 
 ## What is here
 
-- `kaggle/` — frozen public 0.512 baseline, public 0.518+ virtual-tier
-  candidate, and Kaggle metadata/scripts.
+- `kaggle/` — frozen public baselines and isolated Kaggle candidate packages.
 - `module/` — small deterministic helpers used by local checks.
 - `tests/` — unit tests for mass conversion, rank fusion, and submission shape.
 - `evals/` — submission contract validator.
