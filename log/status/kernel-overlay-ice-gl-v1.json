@@ -1,0 +1,14 @@
+{
+  "kernel": "accelra/casmi26-overlay-ice-gl-candidate",
+  "version": 1,
+  "saved_utc": "2026-12-01T15:37:24Z",
+  "worker_status": "NOT_RUN",
+  "competition_submission": "not_submitted",
+  "source": "kozykappa/casmi26-0516-e-overlay-then-ice-gl-isomer-fusion",
+  "reported_public_score": "0.516e (author-reported title; unverified)",
+  "changes": [
+    "formula-consensus overlay before forward MS/MS fusion",
+    "ICEBERG/GLACIER isomer fusion"
+  ],
+  "reason": "Packaged as a no-run candidate while refs 59198715, 59207535, 59208321 remain PENDING and forward-isomer kernel remains QUEUED."
+}
