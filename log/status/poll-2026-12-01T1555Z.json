@@ -1,0 +1,12 @@
+{
+  "polled_utc": "2026-12-01T15:55:17Z",
+  "competition": "enveda-CASMI26-molecule-id-mass-spectra",
+  "refs": [
+    {"ref": 59213344, "status": "PENDING", "public_score": null},
+    {"ref": 59208321, "status": "PENDING", "public_score": null},
+    {"ref": 59207535, "status": "PENDING", "public_score": null},
+    {"ref": 59198715, "status": "COMPLETE", "public_score": 0.512}
+  ],
+  "verified_baseline": {"submission_ref": 59162264, "public_score": 0.488},
+  "remaining_submission_slots_today": 1
+}

@@ -1,0 +1,16 @@
+{
+  "submission_ref": 59213344,
+  "kernel": "accelra/casmi26-overlay-ice-gl-candidate",
+  "kernel_version": 2,
+  "status": "PENDING",
+  "public_score": null,
+  "private_score": null,
+  "submitted_utc": "2026-12-01T15:55:17Z",
+  "description": "Formula-consensus overlay followed by ICE/GL candidate",
+  "output_sha256": "D346F8ACC18D133A653717BDE30D954E15A556C7B96BBD1DC13D0D9808413EB8",
+  "rows": 400,
+  "candidates_per_row": 25,
+  "local_contract": "ok",
+  "submission_path": "code-kernel (-k accelra/casmi26-overlay-ice-gl-candidate -v 2)",
+  "file_upload_attempt": "400 Bad Request; no duplicate ref created"
+}

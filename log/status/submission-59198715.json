@@ -2,10 +2,12 @@
   "submission_ref": 59198715,
   "kernel": "ishankarnick/casmi26-lb-0-512-parent-spectrum-evidence",
   "kernel_version": 1,
-  "status": "PENDING",
-  "public_score": null,
+  "status": "COMPLETE",
+  "public_score": 0.512,
   "private_score": null,
   "submitted_utc": "2026-12-01T09:10:27.5912552Z",
   "description": "Verified public 0.512 parent-spectrum kernel reproduction candidate",
-  "last_checked_utc": "2026-12-01T09:51:10.5849210Z"
+  "last_checked_utc": "2026-12-01T15:49:20Z",
+  "leaderboard_rank": null,
+  "note": "Terminal score observed from Kaggle CLI; rank not exposed in submissions response."
 }
