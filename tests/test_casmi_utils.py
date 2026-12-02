@@ -3,6 +3,7 @@ import pandas as pd
 import pytest
 
 from module.casmi_utils import PROTON, exact25, neutral_mass, rrf_order, stable_rank, validate_submission
+from evals.validate_kernel_metadata import validate_kernel_package
 
 
 def test_neutral_mass_handles_charge_and_unknown_adducts():
@@ -42,3 +43,21 @@ def test_validate_submission_accepts_kaggle_sample_with_smiles_column():
     sample = pd.DataFrame({"molecule_id": ["a", "b"], "smiles": ["", ""]})
     valid = pd.DataFrame({"molecule_id": ["a", "b"], "smiles": [exact25("CCO"), exact25("CCN")]})
     validate_submission(valid, sample)
+
+
+def test_validate_kernel_package_checks_metadata_and_notebook(tmp_path):
+    package = tmp_path / "kernel"
+    package.mkdir()
+    (package / "kernel-metadata.json").write_text(
+        '{"id":"owner/candidate","code_file":"main.ipynb",'
+        '"kernel_type":"notebook","language":"python","is_private":true,'
+        '"dataset_sources":["owner/data"],'
+        '"competition_sources":["enveda-CASMI26-molecule-id-mass-spectra"]}',
+        encoding="utf-8",
+    )
+    (package / "main.ipynb").write_text(
+        '{"nbformat":4,"cells":[]}', encoding="utf-8"
+    )
+    report = validate_kernel_package(package)
+    assert report["status"] == "ok"
+    assert report["cells"] == 0

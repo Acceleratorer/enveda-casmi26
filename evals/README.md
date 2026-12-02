@@ -8,7 +8,12 @@ small utility tests.
 ```powershell
 python -m pytest tests
 python evals/validate_submission.py path\to\submission.csv path\to\sample_submission.csv
+python evals/validate_kernel_metadata.py kaggle\p520-candidate
 ```
+
+The kernel-package check is upload-side validation only. It checks metadata,
+source declarations, privacy, and notebook shape; it does not execute a
+Kaggle kernel or certify a competition score.
 
 For a Kaggle execution, inspect the kernel log and copy the generated
 `submission.csv` into a staging directory before validating it. The visible
