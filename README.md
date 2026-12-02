@@ -29,7 +29,13 @@ The vendored Kaggle CLI is used so the workflow is reproducible on this machine:
 ```powershell
 .\scripts\push_kaggle.ps1
 .\scripts\check_kaggle.ps1
+.\scripts\run_p520_after_quota.ps1
 ```
+
+`run_p520_after_quota.ps1` is intentionally gated: it validates the private
+kernel package, checks quota, waits for a terminal kernel state, downloads only
+`submission.csv`, and validates the 400×25 contract. It does not submit an
+artifact automatically.
 
 The first private candidate (`accelra/casmi26-top1-candidate-v1` v2) scored
 `0.488` at rank `2,159 / 6,408`. The verified parent-spectrum reproduction
