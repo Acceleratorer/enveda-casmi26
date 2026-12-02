@@ -39,7 +39,7 @@ scored `0.505`. The forward-isomer v2 kernel completed as a smoke run only and
 was not submitted. The current public leaderboard top is `0.573`.
 Receipts live under `log/status/`.
 
-GitHub verification is enabled in `.github/workflows/verify.yml`; PRs #1–#25
+GitHub verification is enabled in `.github/workflows/verify.yml`; PRs #1–#29
 were merged into `main`.
 
 ## Reproducibility rules
