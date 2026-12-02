@@ -6,6 +6,11 @@ $Kernel = 'accelra/casmi26-p520-candidate'
 $Output = Join-Path $PSScriptRoot '..\log\kaggle-output\p520-v2'
 
 python evals\validate_kernel_metadata.py $Package
+$quota = & $KagglePy -m kaggle quota --format json | ConvertFrom-Json
+$gpu = $quota | Where-Object resource -eq 'GPU'
+if (-not $gpu -or [double]($gpu.remaining -replace 'h', '') -le 0) {
+    throw "GPU quota unavailable; refreshAt=$($gpu.refreshAt)"
+}
 & $KagglePy -m kaggle quota
 & $KagglePy -m kaggle kernels push -p $Package --accelerator NvidiaTeslaT4
 
