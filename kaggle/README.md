@@ -18,3 +18,8 @@ The source metadata includes public competition and model/dataset dependencies.
 Keep `COMMIT_MODE='smoke'` for a first run; use a separate explicitly named
 scoring version after the smoke log is healthy. Never place Kaggle tokens in
 this repository.
+
+The `v66ag-parent-rerank/` package is a separate private candidate. It preserves
+the public V66AG reproduction and uses the same full-run switch as the source;
+run it only through `scripts/run_v66ag_after_quota.ps1`, which refuses to start
+without GPU quota and validates the downloaded 400-row artifact.

@@ -41,6 +41,10 @@ artifact automatically.
 The P518 package is the ExtLib2-enabled branch of the same public pipeline family;
 it is kept separate from P520 so each GPU run has an auditable configuration.
 
+`v66ag-parent-rerank/` is a private package of the public V66AG reproduction.
+Its post-quota runner is `run_v66ag_after_quota.ps1`; promotion is gated on a
+validated full artifact scoring above the verified `0.513` account baseline.
+
 The first private candidate (`accelra/casmi26-top1-candidate-v1` v2) scored
 `0.488` at rank `2,159 / 6,408`. The verified parent-spectrum reproduction
 later scored `0.512` (ref `59198715`). The overlay candidate ref `59213344`
