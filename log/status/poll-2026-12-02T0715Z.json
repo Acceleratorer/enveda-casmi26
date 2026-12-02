@@ -1,0 +1,18 @@
+{
+  "polled_utc": "2026-12-02T07:15:00Z",
+  "best_verified_account_score": 0.513,
+  "leaderboard_top_public_score": 0.573,
+  "submissions_terminal": [59213344, 59208321, 59207535, 59198715, 59162264],
+  "p520": {
+    "kernel": "accelra/casmi26-p520-candidate",
+    "status": "METADATA_ONLY",
+    "run_blocked_until_utc": "2026-12-05T00:00:00Z"
+  },
+  "repository": {
+    "branch": "main",
+    "clean": true,
+    "open_prs": 0,
+    "latest_merged_pr": 29
+  },
+  "decision": "Goal remains active: top 1 is not verified and P520 has not run."
+}
