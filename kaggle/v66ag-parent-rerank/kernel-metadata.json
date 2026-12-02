@@ -1,7 +1,7 @@
 {
   "id": "accelra/casmi26-v66ag-parent-rerank",
   "id_no": null,
-  "title": "CASMI26 V66AG parent rerank candidate",
+  "title": "casmi26-v66ag-parent-rerank",
   "code_file": "casmi26-parent-spectrum-reranking.ipynb",
   "language": "python",
   "kernel_type": "notebook",
