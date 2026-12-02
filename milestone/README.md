@@ -14,7 +14,8 @@
 | Overlay ICE/GL submission | Ref `59213344`, kernel `accelra/casmi26-overlay-ice-gl-candidate` v2 | verified public `0.513`, complete (polled 2026-12-02 03:44 UTC) |
 | Forward-isomer kernel | `accelra/casmi26-forward-isomer-candidate` v2 | complete, but smoke-only: 12 processed molecules and 388 short rows; not submitted |
 | P520 candidate | `accelra/casmi26-p520-candidate` v1 | metadata-only save; static audit passed, GPU run blocked by 30.75/30.00h quota until 2026-12-05 00:00 UTC |
-| GitHub PR and merge | PRs #1–#32, checks passed where reported and merged | complete |
+| P518 candidate | `accelra/casmi26-p518-candidate` v1 package | ExtLib2-enabled private package; static audit pending GPU run after quota reset |
+| GitHub PR and merge | PRs #1–#33, checks passed where reported and merged | complete |
 
 ## Next experiments
 
