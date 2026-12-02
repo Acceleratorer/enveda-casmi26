@@ -15,7 +15,7 @@
 | Forward-isomer kernel | `accelra/casmi26-forward-isomer-candidate` v2 | complete, but smoke-only: 12 processed molecules and 388 short rows; not submitted |
 | P520 candidate | `accelra/casmi26-p520-candidate` v1 | metadata-only save; static audit passed, GPU run blocked by 30.75/30.00h quota until 2026-12-05 00:00 UTC |
 | P518 candidate | `accelra/casmi26-p518-candidate` v1 package | ExtLib2-enabled private package; static audit pending GPU run after quota reset |
-| GitHub PR and merge | PRs #1–#34, checks passed where reported and merged | complete |
+| GitHub PR and merge | PRs #1–#35, checks passed where reported and merged | complete |
 
 ## Next experiments
 
