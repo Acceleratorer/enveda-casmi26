@@ -1,0 +1,26 @@
+$ErrorActionPreference = 'Stop'
+
+$KagglePy = 'C:\Users\goddt\.codex\vendor\kaggle\kaggle-cli\.venv\Scripts\python.exe'
+$Package = Join-Path $PSScriptRoot '..\kaggle\p520-candidate'
+$Kernel = 'accelra/casmi26-p520-candidate'
+$Output = Join-Path $PSScriptRoot '..\log\kaggle-output\p520-v2'
+
+python evals\validate_kernel_metadata.py $Package
+& $KagglePy -m kaggle quota
+& $KagglePy -m kaggle kernels push -p $Package --accelerator NvidiaTeslaT4
+
+for ($i = 0; $i -lt 96; $i++) {
+    $status = (& $KagglePy -m kaggle kernels status "$Kernel/2" 2>&1 | Out-String)
+    Write-Output $status.Trim()
+    if ($status -match 'COMPLETE|ERROR|CANCEL') { break }
+    Start-Sleep -Seconds 300
+}
+
+New-Item -ItemType Directory -Force $Output | Out-Null
+& $KagglePy -m kaggle kernels output "$Kernel/2" -p $Output -q --file-pattern '^submission\.csv$'
+$submission = Join-Path $Output 'submission.csv'
+if (-not (Test-Path $submission)) { throw 'P520 did not produce submission.csv' }
+
+$sample = Get-ChildItem -Path $env:KAGGLE_SAMPLE -ErrorAction Stop
+python evals\validate_submission.py $submission $sample.FullName
+Get-FileHash $submission -Algorithm SHA256
