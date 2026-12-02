@@ -1,0 +1,23 @@
+{
+  "kernel": "accelra/casmi26-p520-candidate",
+  "version": 1,
+  "saved_utc": "2026-12-02T04:00:00Z",
+  "worker_status": "NOT_RUN",
+  "metadata_only": true,
+  "notebook_sha256": "6758264526aef0ea0530e6bf6780ad40520950d8fad64c4352e7012d6107a137",
+  "notebook_bytes": 981472,
+  "cells": 57,
+  "dataset_sources": 18,
+  "static_audit": {
+    "submission_contract_references": true,
+    "full_run_switch": true,
+    "rank1_rank2_guard": true,
+    "required_sources_present": true
+  },
+  "run_attempt": {
+    "status": "BLOCKED_EXTERNAL_QUOTA",
+    "message": "Maximum weekly GPU quota of 30.00 hours reached.",
+    "attempted_utc": "2026-12-02T04:01:00Z"
+  },
+  "decision": "Do not submit or claim score until a GPU run produces a validated full 400x25 artifact."
+}

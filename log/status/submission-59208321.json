@@ -2,9 +2,10 @@
   "submission_ref": 59208321,
   "kernel": "jtheyogi/enveda-casmi26-apex-v2450-linked-analogues-0523",
   "kernel_version": 1,
-  "status": "PENDING",
-  "public_score": null,
+  "status": "COMPLETE",
+  "public_score": 0.509,
   "private_score": null,
   "submitted_utc": "2026-12-01T13:26:00Z",
-  "description": "Public 0.523 linked analogues candidate"
+  "description": "Public 0.523 linked analogues candidate",
+  "last_checked_utc": "2026-12-02T03:44:00Z"
 }

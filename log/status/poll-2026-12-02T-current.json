@@ -1,0 +1,13 @@
+{
+  "polled_utc": "2026-12-02T03:44:00Z",
+  "competition": "enveda-CASMI26-molecule-id-mass-spectra",
+  "verified_submissions": [
+    {"ref": 59213344, "status": "COMPLETE", "public_score": 0.513, "description": "Overlay formula consensus then ICE GL candidate v2"},
+    {"ref": 59208321, "status": "COMPLETE", "public_score": 0.509, "description": "Public 0.523 linked analogues candidate"},
+    {"ref": 59207535, "status": "COMPLETE", "public_score": 0.505, "description": "Public 0.514 ICE+GL guarded candidate"},
+    {"ref": 59198715, "status": "COMPLETE", "public_score": 0.512, "description": "Verified public 0.512 parent-spectrum kernel reproduction"}
+  ],
+  "best_verified_public_score": 0.513,
+  "leaderboard_top_public_score": 0.573,
+  "decision": "Overlay candidate is the current account baseline; no blend submitted without a validated full 400x25 artifact."
+}

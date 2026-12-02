@@ -2,10 +2,10 @@
   "submission_ref": 59207535,
   "kernel": "kozykappa/casmi26-0-514-exp355-ice-gl-guarded-h1n1",
   "kernel_version": 1,
-  "status": "PENDING",
-  "public_score": null,
+  "status": "COMPLETE",
+  "public_score": 0.505,
   "private_score": null,
   "submitted_utc": "2026-12-01T13:06:01.5063299Z",
   "description": "Public 0.514 ICE+GL guarded candidate",
-  "last_checked_utc": "2026-12-01T13:08:00Z"
+  "last_checked_utc": "2026-12-02T03:44:00Z"
 }
