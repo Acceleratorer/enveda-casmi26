@@ -1,0 +1,14 @@
+{
+  "kernel": "accelra/casmi26-p518-candidate",
+  "version": 1,
+  "source": "dfenglei/casmi26-p518sota-fork",
+  "notebook_sha256": "72354c0e593540eb00e2647b26c2d9ea86473db1ac1801264ec3a07f7dc2ab3f",
+  "configuration": {
+    "enable_extlib2": true,
+    "extlib_tau": 0.78,
+    "extlib_tier2_tau": 0.7,
+    "strict_rank1_rank2_protection": true
+  },
+  "worker_status": "NOT_RUN",
+  "decision": "Run only after quota reset; require a validated full 400x25 submission artifact."
+}
