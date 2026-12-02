@@ -15,12 +15,18 @@ returns `COMPLETE` with a score.
 ## Current account evidence
 
 - Frozen verified baseline: submission `59162264`, public score `0.488`.
-- Verified account improvements: `59198715` scored `0.512`; `59213344` is pending.
-- Other pending account submissions: `59207535`, `59208321`.
+- Verified account improvements: `59198715` scored `0.512`; `59213344` scored `0.513`.
+- `59208321` scored `0.509`; `59207535` scored `0.505`.
 - Public leaderboard snapshot at the poll: top score `0.573`.
+
+## New research lead — P520 / Exp338
+
+The pulled public source `dfenglei/casmi26-p520-fork` describes an Exp338/P520 stack with adduct-aware ExtLib2, a formula posterior rank-2 hedge, conservative rank-1 protection, and the virtual natural-product tier. Its title reports `0.520+`, which is author-reported and not account-verified. It is packaged as `kaggle/p520-candidate/` because it extends the verified `0.513` overlay with a distinct source stack.
+
+Packaging and quota audit are recorded in `research/p520-audit-2026-12-02.md`.
 
 ## Next safe experiment
 
-Wait for the three pending refs. If one improves `0.488`, use that output as
-the parent for a single forward-model or physical-isomer ablation. Do not
-submit a stack of unscored changes while the queue is unresolved.
+Run P520 after the Kaggle weekly GPU quota resets. Require a full 400×25
+artifact and local contract validation before submitting; do not use the
+metadata-only version or a smoke output as a competition submission.
