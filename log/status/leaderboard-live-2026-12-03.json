@@ -1,0 +1,14 @@
+{
+  "observed_utc": "2026-12-03T09:00:00Z",
+  "source": "kaggle competitions leaderboard enveda-CASMI26-molecule-id-mass-spectra --show --format json",
+  "rows_kept": 20,
+  "public_top_score": 0.573,
+  "top_rows": [
+    {"team_id": 16896989, "team_name": "pjmathematician", "score": 0.573},
+    {"team_id": 16926646, "team_name": "Shehab Alshehabi", "score": 0.570},
+    {"team_id": 16961619, "team_name": "Legends", "score": 0.557},
+    {"team_id": 17109816, "team_name": "Ignis in Specu", "score": 0.549},
+    {"team_id": 16893429, "team_name": "trust LB", "score": 0.549}
+  ],
+  "account_best_submission": {"ref": 59213344, "public_score": 0.513}
+}

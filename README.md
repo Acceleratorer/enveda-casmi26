@@ -31,6 +31,7 @@ The vendored Kaggle CLI is used so the workflow is reproducible on this machine:
 .\scripts\check_kaggle.ps1
 .\scripts\run_p520_after_quota.ps1
 .\scripts\run_p518_after_quota.ps1
+.\scripts\run_v520_after_quota.ps1
 ```
 
 `run_p520_after_quota.ps1` is intentionally gated: it validates the private
@@ -44,6 +45,11 @@ it is kept separate from P520 so each GPU run has an auditable configuration.
 `v66ag-parent-rerank/` is a private package of the public V66AG reproduction.
 Its post-quota runner is `run_v66ag_after_quota.ps1`; promotion is gated on a
 validated full artifact scoring above the verified `0.513` account baseline.
+
+`v520-v66ag-overlay-icegl/` is a separate package of the public V520 overlay
+stack. Its post-quota runner is `run_v520_after_quota.ps1`; the public `0.520`
+title score is not treated as an account result until the full artifact is
+validated and submitted.
 
 The first private candidate (`accelra/casmi26-top1-candidate-v1` v2) scored
 `0.488` at rank `2,159 / 6,408`. The verified parent-spectrum reproduction

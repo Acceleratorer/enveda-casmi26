@@ -16,6 +16,7 @@
 | P520 candidate | `accelra/casmi26-p520-candidate` v1 | metadata-only save; static audit passed, GPU run blocked by 30.75/30.00h quota until 2026-12-05 00:00 UTC |
 | P518 candidate | `accelra/casmi26-p518-candidate` v1 package | ExtLib2-enabled private package; static audit pending GPU run after quota reset |
 | V66AG parent rerank candidate | `accelra/casmi26-v66ag-parent-rerank` package | Public V66AG reproduction with held-out tail evidence; static audit complete, GPU run gated by quota and `>0.513` promotion threshold |
+| V520 V66AG + overlay + ICE/GL candidate | `accelra/casmi26-v520-v66ag-overlay-icegl` package | Public title `0.520` source packaged locally; static audit and post-quota runner added, account score pending |
 | GitHub PR and merge | PRs #1–#37, including the V66AG package; verify workflow passed | complete |
 
 ## Next experiments
