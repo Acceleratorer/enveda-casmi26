@@ -35,6 +35,9 @@ The vendored Kaggle CLI is used so the workflow is reproducible on this machine:
 .\scripts\run_v525_after_quota.ps1
 ```
 
+The post-quota runners use `KAGGLE_SAMPLE` when set; otherwise they fall back
+to the checked-in contract fixture at `log/kaggle-output/sample_submission.csv`.
+
 `run_p520_after_quota.ps1` is intentionally gated: it validates the private
 kernel package, checks quota, waits for a terminal kernel state, downloads only
 `submission.csv`, and validates the 400×25 contract. It does not submit an
