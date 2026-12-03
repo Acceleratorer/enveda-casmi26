@@ -1,5 +1,12 @@
 $ErrorActionPreference = 'Stop'
 
+$SamplePath = if ($env:KAGGLE_SAMPLE) {
+    if (Test-Path -LiteralPath $env:KAGGLE_SAMPLE -PathType Container) {
+        (Get-ChildItem -LiteralPath $env:KAGGLE_SAMPLE -Filter sample_submission.csv -File -Recurse | Select-Object -First 1).FullName
+    } else { $env:KAGGLE_SAMPLE }
+} else { Join-Path $PSScriptRoot '..\log\kaggle-output\sample_submission.csv' }
+if (-not $SamplePath -or -not (Test-Path -LiteralPath $SamplePath -PathType Leaf)) { throw "Kaggle sample_submission.csv not found: $SamplePath" }
+
 $KagglePy = 'C:\Users\goddt\.codex\vendor\kaggle\kaggle-cli\.venv\Scripts\python.exe'
 $Package = Join-Path $PSScriptRoot '..\kaggle\v520-v66ag-overlay-icegl'
 $Kernel = 'accelra/casmi26-v520-v66ag-overlay-icegl'
@@ -27,8 +34,7 @@ New-Item -ItemType Directory -Force $Output | Out-Null
 $submission = Join-Path $Output 'submission.csv'
 if (-not (Test-Path $submission)) { throw 'V520 did not produce submission.csv' }
 
-$sample = Get-ChildItem -Path $env:KAGGLE_SAMPLE -ErrorAction Stop
-python evals\validate_submission.py $submission $sample.FullName
+python evals\validate_submission.py $submission $SamplePath
 $hash = Get-FileHash $submission -Algorithm SHA256
 $hash | ConvertTo-Json | Set-Content -Encoding utf8 (Join-Path $Output 'submission.sha256.json')
 Write-Output $hash

@@ -1,5 +1,12 @@
 $ErrorActionPreference = 'Stop'
 
+$SamplePath = if ($env:KAGGLE_SAMPLE) {
+    if (Test-Path -LiteralPath $env:KAGGLE_SAMPLE -PathType Container) {
+        (Get-ChildItem -LiteralPath $env:KAGGLE_SAMPLE -Filter sample_submission.csv -File -Recurse | Select-Object -First 1).FullName
+    } else { $env:KAGGLE_SAMPLE }
+} else { Join-Path $PSScriptRoot '..\log\kaggle-output\sample_submission.csv' }
+if (-not $SamplePath -or -not (Test-Path -LiteralPath $SamplePath -PathType Leaf)) { throw "Kaggle sample_submission.csv not found: $SamplePath" }
+
 $KagglePy = 'C:\Users\goddt\.codex\vendor\kaggle\kaggle-cli\.venv\Scripts\python.exe'
 $Package = Join-Path $PSScriptRoot '..\kaggle\p520-candidate'
 $Kernel = 'accelra/casmi26-p520-candidate'
@@ -20,12 +27,12 @@ for ($i = 0; $i -lt 96; $i++) {
     if ($status -match 'COMPLETE|ERROR|CANCEL') { break }
     Start-Sleep -Seconds 300
 }
+if ($status -notmatch 'COMPLETE') { throw "P520 kernel did not complete: $status" }
 
 New-Item -ItemType Directory -Force $Output | Out-Null
 & $KagglePy -m kaggle kernels output "$Kernel/2" -p $Output -q --file-pattern '^submission\.csv$'
 $submission = Join-Path $Output 'submission.csv'
 if (-not (Test-Path $submission)) { throw 'P520 did not produce submission.csv' }
 
-$sample = Get-ChildItem -Path $env:KAGGLE_SAMPLE -ErrorAction Stop
-python evals\validate_submission.py $submission $sample.FullName
+python evals\validate_submission.py $submission $SamplePath
 Get-FileHash $submission -Algorithm SHA256
