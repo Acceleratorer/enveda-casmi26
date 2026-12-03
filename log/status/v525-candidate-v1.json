@@ -1,0 +1,16 @@
+{
+  "candidate": "v525-v66ag-icegl-v14",
+  "kernel": "accelra/casmi26-v525-v66ag-icegl-v14",
+  "source_kernel": "mohitnehete2005/casmi26-apex-525-sota-v66ag-icegl-v14",
+  "source_notebook_sha256": "0AF79D77924F9ADA46707D9B520B91284C300E1EC1726C2FB69813E242C47990",
+  "pulled_utc": "2026-12-03T10:00:00Z",
+  "cells": 38,
+  "dataset_sources": 18,
+  "machine_shape": "NvidiaTeslaT4",
+  "public_title_score": 0.525,
+  "public_title_score_verified": false,
+  "account_baseline": 0.513,
+  "worker_status": "NOT_RUN",
+  "run_gate": "GPU quota reset at 2026-12-05T00:00:00Z; require full 400-row artifact and score > 0.513",
+  "metadata_validation": "passed"
+}
