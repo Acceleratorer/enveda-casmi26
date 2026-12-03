@@ -32,6 +32,7 @@ The vendored Kaggle CLI is used so the workflow is reproducible on this machine:
 .\scripts\run_p520_after_quota.ps1
 .\scripts\run_p518_after_quota.ps1
 .\scripts\run_v520_after_quota.ps1
+.\scripts\run_v525_after_quota.ps1
 ```
 
 `run_p520_after_quota.ps1` is intentionally gated: it validates the private
@@ -50,6 +51,10 @@ validated full artifact scoring above the verified `0.513` account baseline.
 stack. Its post-quota runner is `run_v520_after_quota.ps1`; the public `0.520`
 title score is not treated as an account result until the full artifact is
 validated and submitted.
+
+`v525-v66ag-icegl-v14/` is the newer public V525+ V66AG/ICEGL package. Its
+post-quota runner is `run_v525_after_quota.ps1`; its public title score remains
+unverified on the account.
 
 The first private candidate (`accelra/casmi26-top1-candidate-v1` v2) scored
 `0.488` at rank `2,159 / 6,408`. The verified parent-spectrum reproduction

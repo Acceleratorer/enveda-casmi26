@@ -27,3 +27,7 @@ without GPU quota and validates the downloaded 400-row artifact.
 The `v520-v66ag-overlay-icegl/` package is the newer public V520 stack. It is
 kept separate from the other candidates and runs only through
 `scripts/run_v520_after_quota.ps1` after the weekly GPU quota refresh.
+
+The `v525-v66ag-icegl-v14/` package is the separate V525+ public stack. Run it
+only through `scripts/run_v525_after_quota.ps1` after the weekly GPU quota
+refresh.
