@@ -23,3 +23,7 @@ The `v66ag-parent-rerank/` package is a separate private candidate. It preserves
 the public V66AG reproduction and uses the same full-run switch as the source;
 run it only through `scripts/run_v66ag_after_quota.ps1`, which refuses to start
 without GPU quota and validates the downloaded 400-row artifact.
+
+The `v520-v66ag-overlay-icegl/` package is the newer public V520 stack. It is
+kept separate from the other candidates and runs only through
+`scripts/run_v520_after_quota.ps1` after the weekly GPU quota refresh.
