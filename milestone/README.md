@@ -17,13 +17,13 @@
 | P518 candidate | `accelra/casmi26-p518-candidate` v1 package | ExtLib2-enabled private package; static audit pending GPU run after quota reset |
 | V66AG parent rerank candidate | `accelra/casmi26-v66ag-parent-rerank` package | Public V66AG reproduction with held-out tail evidence; static audit complete, GPU run gated by quota and `>0.513` promotion threshold |
 | V520 V66AG + overlay + ICE/GL candidate | `accelra/casmi26-v520-v66ag-overlay-icegl` package | Public title `0.520` source packaged locally; static audit and post-quota runner added, account score pending |
-| V525 V66AG + ICE/GL V14 candidate | `accelra/casmi26-v525-v66ag-icegl-v14` package | Public title `0.525+` source packaged locally; static audit and post-quota runner added, account score pending |
+| V525 V66AG + ICE/GL V14 candidate | Code submission ref `59428796`, kernel `accelra/casmi26-v525-v66ag-icegl-v14-candidate` v1 | account-verified public `0.520`, complete; hidden artifact download returned 403, local commit output was smoke-only |
 | GitHub PR and merge | PRs #1–#37, including the V66AG package; verify workflow passed | complete |
 
 ## Next experiments
 
-1. Use the verified `0.513` overlay candidate as the current account baseline.
-2. Promote the best verified candidate only if it improves `0.513`
+1. Use the verified `0.520` V525 code submission as the current account baseline.
+2. Promote the best verified candidate only if it improves `0.520`
    result; record score, rank, runtime, failure count, and output hash in `log/`.
 3. Resume one-stage ablations after GPU quota resets; keep the verified
-   `0.513` overlay as the promotion gate.
+   `0.520` V525 submission as the promotion gate.

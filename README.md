@@ -64,9 +64,10 @@ unverified on the account.
 The first private candidate (`accelra/casmi26-top1-candidate-v1` v2) scored
 `0.488` at rank `2,159 / 6,408`. The verified parent-spectrum reproduction
 later scored `0.512` (ref `59198715`). The overlay candidate ref `59213344`
-then scored a verified `0.513`; linked analogues scored `0.509` and ICE+GL
-scored `0.505`. The forward-isomer v2 kernel completed as a smoke run only and
-was not submitted. The current public leaderboard top is `0.573`.
+scored `0.513`; V525 code submission ref `59428796` then improved the verified
+account score to `0.520`. Linked analogues scored `0.509` and ICE+GL scored
+`0.505`. The current public leaderboard top is `0.573`; top-1 is not yet
+verified on this account.
 Receipts live under `log/status/`.
 
 GitHub verification is enabled in `.github/workflows/verify.yml`; PRs #1–#37

@@ -1,0 +1,21 @@
+{
+  "submission_ref": 59428796,
+  "kernel": "accelra/casmi26-v525-v66ag-icegl-v14-candidate",
+  "kernel_version": 1,
+  "description": "V525 V66AG ICEGL V14 hidden rerun",
+  "status": "COMPLETE",
+  "public_score": 0.520,
+  "private_score": null,
+  "submitted_utc": "2026-12-06T07:26:36Z",
+  "account_verified": true,
+  "baseline_before": 0.513,
+  "local_commit_artifact": {
+    "rows": 400,
+    "full_candidate_rows": 12,
+    "fallback_rows": 388,
+    "sha256": "7583E0AADD3B0196BCF5EE443AAC3063320D037E9B3E241E3D426083D92F68D6",
+    "contract": "failed_smoke_only"
+  },
+  "hidden_artifact_download": "403_forbidden",
+  "promotion": "passed_score_gate"
+}
