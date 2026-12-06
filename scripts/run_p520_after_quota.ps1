@@ -19,10 +19,15 @@ if (-not $gpu -or [double]($gpu.remaining -replace 'h', '') -le 0) {
     throw "GPU quota unavailable; refreshAt=$($gpu.refreshAt)"
 }
 & $KagglePy -m kaggle quota
-& $KagglePy -m kaggle kernels push -p $Package --accelerator NvidiaTeslaT4
+$push = (& $KagglePy -m kaggle kernels push -p $Package --accelerator NvidiaTeslaT4 2>&1 | Out-String)
+Write-Output $push.Trim()
+$kernelMatch = [regex]::Match($push, 'https://www\.kaggle\.com/code/([^/\s]+/[^/\s]+)')
+if ($kernelMatch.Success) { $Kernel = $kernelMatch.Groups[1].Value }
+$versionMatch = [regex]::Match($push, 'Kernel version (\d+)')
+$KernelRef = if ($versionMatch.Success) { "$Kernel/$($versionMatch.Groups[1].Value)" } else { $Kernel }
 
 for ($i = 0; $i -lt 96; $i++) {
-    $status = (& $KagglePy -m kaggle kernels status "$Kernel/2" 2>&1 | Out-String)
+    $status = (& $KagglePy -m kaggle kernels status $KernelRef 2>&1 | Out-String)
     Write-Output $status.Trim()
     if ($status -match 'COMPLETE|ERROR|CANCEL') { break }
     Start-Sleep -Seconds 300
@@ -30,7 +35,7 @@ for ($i = 0; $i -lt 96; $i++) {
 if ($status -notmatch 'COMPLETE') { throw "P520 kernel did not complete: $status" }
 
 New-Item -ItemType Directory -Force $Output | Out-Null
-& $KagglePy -m kaggle kernels output "$Kernel/2" -p $Output -q --file-pattern '^submission\.csv$'
+& $KagglePy -m kaggle kernels output $KernelRef -p $Output -q --file-pattern '^submission\.csv$'
 $submission = Join-Path $Output 'submission.csv'
 if (-not (Test-Path $submission)) { throw 'P520 did not produce submission.csv' }
 

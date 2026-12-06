@@ -37,6 +37,8 @@ The vendored Kaggle CLI is used so the workflow is reproducible on this machine:
 
 The post-quota runners use `KAGGLE_SAMPLE` when set; otherwise they fall back
 to the checked-in contract fixture at `log/kaggle-output/sample_submission.csv`.
+They also use the kernel URL and version returned by `kaggle kernels push`,
+because Kaggle can normalize a metadata id into a different public slug.
 
 `run_p520_after_quota.ps1` is intentionally gated: it validates the private
 kernel package, checks quota, waits for a terminal kernel state, downloads only
