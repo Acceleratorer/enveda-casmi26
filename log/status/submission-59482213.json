@@ -1,0 +1,14 @@
+{
+  "submission_ref": 59482213,
+  "kernel": "accelra/casmi26-v520-v66ag-overlay-ice-gl-candidate",
+  "kernel_version": 1,
+  "description": "V520 V66AG overlay ICE GL hidden rerun",
+  "status": "COMPLETE",
+  "public_score": 0.52,
+  "private_score": null,
+  "submitted_utc": "2026-12-07T07:46:38Z",
+  "account_verified": true,
+  "baseline_before": 0.52,
+  "promotion": false,
+  "decision": "retain V525 ref 59428796; score tied at 0.520"
+}

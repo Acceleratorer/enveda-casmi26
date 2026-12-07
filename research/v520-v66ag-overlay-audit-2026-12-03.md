@@ -13,10 +13,10 @@
 
 ## Gate
 
-After the weekly GPU quota refresh, run
-`scripts/run_v520_after_quota.ps1`. Require a terminal kernel status, a full
-400-row artifact, local contract validation, output SHA256, and a Kaggle score
-strictly above `0.513` before promotion.
+The post-quota GPU run completed as code submission ref `59482213` with account
+public score `0.520`. It matches the V525 baseline, so the candidate is retained
+as a reproducibility result and is not promoted. The output download endpoint
+timed out; the terminal account submission is authoritative.
 
 ## Provenance
 
