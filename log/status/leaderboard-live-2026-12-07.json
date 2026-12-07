@@ -1,0 +1,106 @@
+{
+  "observed_utc": "2026-12-07T20:26:05Z",
+  "source": "kaggle competitions leaderboard enveda-CASMI26-molecule-id-mass-spectra --public --download",
+  "public_top_score": 0.575,
+  "rows_kept": 10,
+  "top_rows": [
+    {
+      "rank": 1,
+      "team_id": 16926646,
+      "team_name": "Shehab Alshehabi",
+      "score": 0.575,
+      "submission_count": 373,
+      "last_submission_date": "2026-12-07 12:34:58",
+      "members": "shehabalshehabi"
+    },
+    {
+      "rank": 2,
+      "team_id": 16896989,
+      "team_name": "pjmathematician",
+      "score": 0.575,
+      "submission_count": 405,
+      "last_submission_date": "2026-12-07 03:48:20",
+      "members": "pjmathematician"
+    },
+    {
+      "rank": 3,
+      "team_id": 16961619,
+      "team_name": "Need luck.",
+      "score": 0.561,
+      "submission_count": 331,
+      "last_submission_date": "2026-12-07 00:22:04",
+      "members": "aypyaypy,isakatsuyoshi,jjinho,pavelsavchenkov,ttyn4519"
+    },
+    {
+      "rank": 4,
+      "team_id": 16893429,
+      "team_name": "trust LB",
+      "score": 0.559,
+      "submission_count": 159,
+      "last_submission_date": "2026-12-07 04:47:43",
+      "members": "goonew"
+    },
+    {
+      "rank": 5,
+      "team_id": 17262395,
+      "team_name": "Aneesh & Yash & Vamshi",
+      "score": 0.556,
+      "submission_count": 160,
+      "last_submission_date": "2026-12-07 09:15:13",
+      "members": "cassinicraft,vamshikrishnaemmadi,yash9439"
+    },
+    {
+      "rank": 6,
+      "team_id": 16913519,
+      "team_name": "Rafi Hai",
+      "score": 0.556,
+      "submission_count": 351,
+      "last_submission_date": "2026-12-07 11:41:40",
+      "members": "rafiko1"
+    },
+    {
+      "rank": 7,
+      "team_id": 17109816,
+      "team_name": "Ignis in Specu",
+      "score": 0.556,
+      "submission_count": 278,
+      "last_submission_date": "2026-12-07 09:16:58",
+      "members": "beaachcities,wuliaokaola"
+    },
+    {
+      "rank": 8,
+      "team_id": 16898262,
+      "team_name": "snehal",
+      "score": 0.554,
+      "submission_count": 127,
+      "last_submission_date": "2026-12-07 11:48:36",
+      "members": "snehalverma10"
+    },
+    {
+      "rank": 9,
+      "team_id": 17014640,
+      "team_name": "Terry and democat",
+      "score": 0.553,
+      "submission_count": 344,
+      "last_submission_date": "2026-12-07 09:52:50",
+      "members": "eimhluo1764,w1326627677"
+    },
+    {
+      "rank": 10,
+      "team_id": 16906021,
+      "team_name": "Camaro",
+      "score": 0.552,
+      "submission_count": 351,
+      "last_submission_date": "2026-12-07 12:32:46",
+      "members": "bamps53"
+    }
+  ],
+  "account_best_submission": {
+    "ref": 59428796,
+    "public_score": 0.52
+  },
+  "pending_account_submissions": [
+    59506712,
+    59503373
+  ]
+}
