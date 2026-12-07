@@ -1,0 +1,15 @@
+{
+  "candidate": "fork531-neural-rank1-swap",
+  "source_kernel": "listenj/casmi26-fork531",
+  "source_public_score": 0.531,
+  "source_public_score_verified": true,
+  "source_notebook_sha256": "266918C6CC6284DADB3C9C4C7DC36FF913508CA76E2EFC615A132F3AEF06D5E9",
+  "kernel": "accelra/casmi26-fork531-candidate",
+  "kernel_version": null,
+  "worker_status": "NOT_PUSHED",
+  "account_baseline": 0.52,
+  "promotion_gate": "require terminal account score > 0.520",
+  "accelerator": "NvidiaTeslaT4",
+  "tpu_compatibility": "not_applicable: PyTorch CUDA + RDKit pipeline; no torch_xla/TensorFlow/JAX path",
+  "metadata_validation": "pending"
+}
