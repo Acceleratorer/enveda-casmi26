@@ -18,12 +18,13 @@
 | V66AG parent rerank candidate | `accelra/casmi26-v66ag-parent-rerank` package | Public V66AG reproduction with held-out tail evidence; static audit complete, GPU run gated by quota and `>0.513` promotion threshold |
 | V520 V66AG + overlay + ICE/GL candidate | `accelra/casmi26-v520-v66ag-overlay-icegl` package | Public title `0.520` source packaged locally; static audit and post-quota runner added, account score pending |
 | V525 V66AG + ICE/GL V14 candidate | Code submission ref `59428796`, kernel `accelra/casmi26-v525-v66ag-icegl-v14-candidate` v1 | account-verified public `0.520`, complete; hidden artifact download returned 403, local commit output was smoke-only |
-| GitHub PR and merge | PRs #1–#37, including the V66AG package; verify workflow passed | complete |
+| Fork526 V66AG + stratified analog candidate | `accelra/casmi26-fork526-candidate` v1 from `listenj/casmi26-fork526` | queued; source title/public signal `0.575` is unverified on this account |
+| GitHub PR and merge | PRs #1–#44, including the V66AG package and V525 evidence; verify workflow passed | complete |
 
 ## Next experiments
 
 1. Use the verified `0.520` V525 code submission as the current account baseline.
 2. Promote the best verified candidate only if it improves `0.520`
    result; record score, rank, runtime, failure count, and output hash in `log/`.
-3. Resume one-stage ablations after GPU quota resets; keep the verified
-   `0.520` V525 submission as the promotion gate.
+3. Run Fork526 first; keep the verified `0.520` V525 submission as the promotion gate.
+4. Use TPU only for a rewritten XLA/JAX model path; it is not compatible with the current RDKit/PyTorch notebook.

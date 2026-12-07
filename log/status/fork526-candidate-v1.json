@@ -1,0 +1,16 @@
+{
+  "candidate": "fork526-v66ag-strat-analog",
+  "source_kernel": "listenj/casmi26-fork526",
+  "source_title_score": 0.575,
+  "source_title_score_verified": false,
+  "kernel": "accelra/casmi26-fork526-candidate",
+  "kernel_version": 1,
+  "worker_status": "QUEUED",
+  "account_baseline": 0.52,
+  "account_submission_ref": null,
+  "promotion_gate": "require terminal account score > 0.520; public target currently 0.575",
+  "source_notebook_sha256": "A004D0F772293341F301E008A4FE3FBA31CEC8CE18525A12D2F71B6EFCFAFFCD",
+  "accelerator": "NvidiaTeslaT4",
+  "tpu_compatibility": "not_applicable: source uses torch CUDA and RDKit; no torch_xla, TensorFlow, or JAX path",
+  "metadata_validation": "passed"
+}
