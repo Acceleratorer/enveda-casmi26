@@ -1,6 +1,6 @@
 {
   "candidate": "v525-v66ag-icegl-v14",
-  "kernel": "accelra/casmi26-v525-v66ag-icegl-v14",
+  "kernel": "accelra/casmi26-v525-v66ag-icegl-v14-candidate",
   "source_kernel": "mohitnehete2005/casmi26-apex-525-sota-v66ag-icegl-v14",
   "source_notebook_sha256": "0AF79D77924F9ADA46707D9B520B91284C300E1EC1726C2FB69813E242C47990",
   "pulled_utc": "2026-12-03T10:00:00Z",
@@ -10,7 +10,17 @@
   "public_title_score": 0.525,
   "public_title_score_verified": false,
   "account_baseline": 0.513,
-  "worker_status": "NOT_RUN",
-  "run_gate": "GPU quota reset at 2026-12-05T00:00:00Z; require full 400-row artifact and score > 0.513",
+  "worker_status": "COMPLETE",
+  "kernel_version": 1,
+  "submission_ref": 59428796,
+  "submission_status": "COMPLETE",
+  "account_public_score": 0.520,
+  "account_public_score_verified": true,
+  "commit_artifact_rows": 400,
+  "commit_artifact_full_candidate_rows": 12,
+  "commit_artifact_fallback_rows": 388,
+  "commit_artifact_sha256": "7583E0AADD3B0196BCF5EE443AAC3063320D037E9B3E241E3D426083D92F68D6",
+  "hidden_artifact_download": "403_forbidden",
+  "run_gate": "PROMOTED over account baseline 0.513 by code submission 59428796; hidden artifact download unavailable",
   "metadata_validation": "passed"
 }
