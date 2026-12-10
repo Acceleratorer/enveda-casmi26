@@ -1,0 +1,45 @@
+{
+  "observed_utc": "2026-12-10T14:40:57Z",
+  "source": "kaggle competitions leaderboard enveda-CASMI26-molecule-id-mass-spectra --public --download",
+  "public_top_score": 0.591,
+  "account_team": "Accelra",
+  "account_best_submission": {
+    "ref": 59506712,
+    "score": 0.531,
+    "rank": 783,
+    "submission_count": 21
+  },
+  "top_rows": [
+    {
+      "rank": 1,
+      "team_name": "Aneesh & Yash & Vamshi",
+      "score": 0.591
+    },
+    {
+      "rank": 2,
+      "team_name": "Shehab Alshehabi",
+      "score": 0.578
+    },
+    {
+      "rank": 3,
+      "team_name": "Terry and democat",
+      "score": 0.578
+    },
+    {
+      "rank": 4,
+      "team_name": "pjmathematician",
+      "score": 0.575
+    },
+    {
+      "rank": 5,
+      "team_name": "trust CV !!",
+      "score": 0.562
+    }
+  ],
+  "pending_or_recent_candidates": {
+    "fork526_ref": 59503373,
+    "fork526_score": 0.526,
+    "fork531_ref": 59506712,
+    "fork531_score": 0.531
+  }
+}
