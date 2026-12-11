@@ -1,6 +1,6 @@
 {
-  "id": "accelra/casmi26-e1-multispectrum-adjudication-541-candidate",
-  "title": "CASMI26 E1 multispectrum adjudication 541 candidate",
+  "id": "accelra/casmi26-e1-adjudication-541",
+  "title": "CASMI26 E1 adjudication 541",
   "code_file": "casmi26-e1-541.ipynb",
   "language": "python",
   "kernel_type": "notebook",
