@@ -18,14 +18,15 @@
 | V66AG parent rerank candidate | `accelra/casmi26-v66ag-parent-rerank` package | Public V66AG reproduction with held-out tail evidence; static audit complete, GPU run gated by quota and `>0.513` promotion threshold |
 | V520 V66AG + overlay + ICE/GL candidate | Code submission ref `59482213`, kernel `accelra/casmi26-v520-v66ag-overlay-ice-gl-candidate` v1 | account-verified `0.520`, ties V525 baseline; retained, not promoted |
 | V525 V66AG + ICE/GL V14 candidate | Code submission ref `59428796`, kernel `accelra/casmi26-v525-v66ag-icegl-v14-candidate` v1 | account-verified public `0.520`, complete; hidden artifact download returned 403, local commit output was smoke-only |
-| Fork526 V66AG + stratified analog candidate | `accelra/casmi26-fork526-candidate` v1 from `listenj/casmi26-fork526` | queued; current public top `0.575` is recorded in `log/status/leaderboard-live-2026-12-07.json`; account score pending |
-| Fork531 neural rank-1 candidate | `accelra/casmi26-fork531-candidate` v1 from `listenj/casmi26-fork531` | queued; source public `0.531` is not account-verified |
-| GitHub PR and merge | PRs #1–#48, including Fork526/Fork531 packages and push evidence; verify workflow passed | complete |
+| Fork526 V66AG + stratified analog candidate | `accelra/casmi26-fork526-candidate` v1 from `listenj/casmi26-fork526`; ref `59503373` | account-verified `0.526`, not promoted; source title `0.575` is unverified |
+| Fork531 neural rank-1 candidate | `accelra/casmi26-fork531-candidate` v1 from `listenj/casmi26-fork531`; ref `59506712` | account-verified `0.531`, promoted best account candidate |
+| E1 multispectrum adjudication candidate | `accelra/casmi26-e1-adjudication-541` v1; code submission ref `59716466` | hidden scoring pending; visible run is smoke-only and not promoted |
+| GitHub PR and merge | PRs #1–#52, including Fork526/Fork531/E1 packages and push evidence; verify workflow passed | complete |
 
 ## Next experiments
 
-1. Use the verified `0.520` V525 code submission as the current account baseline.
-2. Promote the best verified candidate only if it improves `0.520`
+1. Use the verified `0.531` Fork531 code submission as the current account baseline.
+2. Promote the best verified candidate only if it improves `0.531`
    result; record score, rank, runtime, failure count, and output hash in `log/`.
-3. Run Fork526 first; keep the verified `0.520` V525 submission as the promotion gate.
+3. Finish the E1 hidden score poll; promote only above `0.531`.
 4. Use TPU only for a rewritten XLA/JAX model path; it is not compatible with the current RDKit/PyTorch notebook.
