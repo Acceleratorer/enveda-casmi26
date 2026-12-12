@@ -73,7 +73,7 @@ completed at `0.456` and the three-engine ref `59727691` completed at `0.296`,
 so neither passed the `0.531` promotion gate.
 Receipts live under `log/status/`.
 
-GitHub verification is enabled in `.github/workflows/verify.yml`; PRs #1–#55
+GitHub verification is enabled in `.github/workflows/verify.yml`; PRs #1–#56
 were merged into `main`.
 
 ## Reproducibility rules

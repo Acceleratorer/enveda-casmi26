@@ -23,12 +23,12 @@
 | Iter17 reproduction candidate | `accelra/casmi26-0532-repro-iter17` v1 from `dankuomu/casmi26-iter17mh4mass`; ref `59728091` | source public `0.532`; account hidden scoring pending |
 | E1 multispectrum adjudication candidate | `accelra/casmi26-e1-adjudication-541` v1; code submission ref `59716466` | account-verified `0.456`, below baseline; not promoted |
 | Three-engine synergy probe | `accelra/casmi26-three-engine-probe` v1; code submission ref `59727691` | account-verified `0.296`, below baseline; not promoted |
-| GitHub PR and merge | PRs #1–#55, including Iter17 receipt and score evidence; verify workflow passed | complete |
+| GitHub PR and merge | PRs #1–#56, including Iter17 receipt and terminal score evidence; verify workflow passed | complete |
 
 ## Next experiments
 
 1. Use the verified `0.531` Fork531 code submission as the current account baseline until ref `59728091` reaches a terminal score.
 2. Promote the best verified candidate only if it improves `0.531`
    result; record score, rank, runtime, failure count, and output hash in `log/`.
-3. Finish the E1 hidden score poll; promote only above `0.531`.
+3. Finish the Iter17 hidden score poll; promote only above `0.531`.
 4. Use TPU only for a rewritten XLA/JAX model path; it is not compatible with the current RDKit/PyTorch notebook.
