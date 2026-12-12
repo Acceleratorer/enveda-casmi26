@@ -21,13 +21,13 @@
 | Fork526 V66AG + stratified analog candidate | `accelra/casmi26-fork526-candidate` v1 from `listenj/casmi26-fork526`; ref `59503373` | account-verified `0.526`, not promoted; source title `0.575` is unverified |
 | Fork531 neural rank-1 candidate | `accelra/casmi26-fork531-candidate` v1 from `listenj/casmi26-fork531`; ref `59506712` | account-verified `0.531`, promoted best account candidate |
 | Iter17 reproduction candidate | `accelra/casmi26-0532-repro-iter17` v1 from `dankuomu/casmi26-iter17mh4mass`; ref `59728091` | source public `0.532`; account hidden scoring pending |
-| E1 multispectrum adjudication candidate | `accelra/casmi26-e1-adjudication-541` v1; code submission ref `59716466` | hidden scoring pending; visible run is smoke-only and not promoted |
-| Three-engine synergy probe | `accelra/casmi26-three-engine-probe` v1; code submission ref `59727691` | full local artifact; account hidden scoring pending |
-| GitHub PR and merge | PRs #1–#52, including Fork526/Fork531/E1 packages and push evidence; verify workflow passed | complete |
+| E1 multispectrum adjudication candidate | `accelra/casmi26-e1-adjudication-541` v1; code submission ref `59716466` | account-verified `0.456`, below baseline; not promoted |
+| Three-engine synergy probe | `accelra/casmi26-three-engine-probe` v1; code submission ref `59727691` | account-verified `0.296`, below baseline; not promoted |
+| GitHub PR and merge | PRs #1–#55, including Iter17 receipt and score evidence; verify workflow passed | complete |
 
 ## Next experiments
 
-1. Use the verified `0.531` Fork531 code submission as the current account baseline until ref `59728091`, `59727691`, or `59716466` reaches a terminal score.
+1. Use the verified `0.531` Fork531 code submission as the current account baseline until ref `59728091` reaches a terminal score.
 2. Promote the best verified candidate only if it improves `0.531`
    result; record score, rank, runtime, failure count, and output hash in `log/`.
 3. Finish the E1 hidden score poll; promote only above `0.531`.

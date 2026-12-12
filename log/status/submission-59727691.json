@@ -2,7 +2,10 @@
   "submission_ref": 59727691,
   "kernel": "accelra/casmi26-three-engine-probe",
   "kernel_version": 1,
-  "status": "PENDING",
+  "status": "COMPLETE",
+  "public_score": 0.296,
+  "private_score": null,
+  "scored_utc": "2026-12-12T05:59:53Z",
   "description": "Public 3-engine synergy full artifact hidden rerun",
   "submitted_utc": "2026-12-12T01:56:23.647Z",
   "accelerator": "NvidiaTeslaT4",
@@ -12,5 +15,6 @@
   "source_artifact_sha256": "4b3ddccbc74b00e79155aa00d3339ff869ef6345e00a33d002d6534c21e27b61",
   "local_contract": "400 rows, 25 candidates per molecule",
   "promotion_gate": "promote only if terminal public score > 0.531",
-  "note": "Code-kernel submission requested hidden rerun; do not promote while pending"
+  "promotion": false,
+  "note": "Terminal score is below the 0.531 account baseline; retain as a negative probe"
 }
