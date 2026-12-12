@@ -2,7 +2,10 @@
   "submission_ref": 59728091,
   "kernel": "accelra/casmi26-0532-repro-iter17",
   "kernel_version": 1,
-  "status": "PENDING",
+  "status": "COMPLETE",
+  "public_score": 0.532,
+  "private_score": null,
+  "scored_utc": "2026-12-12T13:09:36Z",
   "description": "Verified public 0.532 Iter17 reproduction hidden rerun",
   "submitted_utc": "2026-12-12T02:09:55.720Z",
   "source_kernel": "dankuomu/casmi26-iter17mh4mass",
@@ -13,6 +16,11 @@
   "local_contract": "400 rows, 25 candidates per molecule",
   "local_artifact": ".tmp/ml-submission/submission.csv",
   "local_artifact_sha256": "4B3DDCCBC74B00E79155AA00D3339FF869EF6345E00A33D002D6534C21E27B61",
-  "promotion_gate": "promote only if terminal account score > 0.531",
-  "note": "Code-kernel submission requested hidden rerun; do not promote while pending"
+  "promotion_gate": "promote only if terminal public score > 0.531",
+  "account_rank_snapshot": 1370,
+  "account_submission_count": 24,
+  "leaderboard_snapshot": "kaggle competitions leaderboard --public --download (2026-12-12)",
+  "account_verified": true,
+  "promotion": "PROMOTED_BEST_ACCOUNT",
+  "note": "Terminal score improves the 0.531 account baseline by 0.001"
 }

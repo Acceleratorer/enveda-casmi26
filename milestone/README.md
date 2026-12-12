@@ -20,15 +20,15 @@
 | V525 V66AG + ICE/GL V14 candidate | Code submission ref `59428796`, kernel `accelra/casmi26-v525-v66ag-icegl-v14-candidate` v1 | account-verified public `0.520`, complete; hidden artifact download returned 403, local commit output was smoke-only |
 | Fork526 V66AG + stratified analog candidate | `accelra/casmi26-fork526-candidate` v1 from `listenj/casmi26-fork526`; ref `59503373` | account-verified `0.526`, not promoted; source title `0.575` is unverified |
 | Fork531 neural rank-1 candidate | `accelra/casmi26-fork531-candidate` v1 from `listenj/casmi26-fork531`; ref `59506712` | account-verified `0.531`, promoted best account candidate |
-| Iter17 reproduction candidate | `accelra/casmi26-0532-repro-iter17` v1 from `dankuomu/casmi26-iter17mh4mass`; ref `59728091` | source public `0.532`; account hidden scoring pending |
+| Iter17 reproduction candidate | `accelra/casmi26-0532-repro-iter17` v1 from `dankuomu/casmi26-iter17mh4mass`; ref `59728091` | account-verified `0.532`, rank `1,370`; promoted best account candidate |
 | E1 multispectrum adjudication candidate | `accelra/casmi26-e1-adjudication-541` v1; code submission ref `59716466` | account-verified `0.456`, below baseline; not promoted |
 | Three-engine synergy probe | `accelra/casmi26-three-engine-probe` v1; code submission ref `59727691` | account-verified `0.296`, below baseline; not promoted |
 | GitHub PR and merge | PRs #1–#56, including Iter17 receipt and terminal score evidence; verify workflow passed | complete |
 
 ## Next experiments
 
-1. Use the verified `0.531` Fork531 code submission as the current account baseline until ref `59728091` reaches a terminal score.
+1. Use the verified `0.532` Iter17 code submission (ref `59728091`) as the current account baseline.
 2. Promote the best verified candidate only if it improves `0.531`
    result; record score, rank, runtime, failure count, and output hash in `log/`.
-3. Finish the Iter17 hidden score poll; promote only above `0.531`.
+3. Search for a reproducible candidate above `0.532`; preserve the current artifact as the rollback baseline.
 4. Use TPU only for a rewritten XLA/JAX model path; it is not compatible with the current RDKit/PyTorch notebook.
