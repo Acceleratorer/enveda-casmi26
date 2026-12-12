@@ -68,7 +68,8 @@ scored `0.513`; V525 code submission ref `59428796` then improved the verified
 account score to `0.520`. Linked analogues scored `0.509` and ICE+GL scored
 `0.505`. The current public leaderboard top is `0.591`; top-1 is not yet
 verified on this account. The Iter17 reproduction submission ref `59728091`
-(source public `0.532`) is still pending account scoring. The E1 ref `59716466`
+(source public `0.532`) completed at account score `0.532` and is now the
+promoted best account candidate (rank `1,370`). The E1 ref `59716466`
 completed at `0.456` and the three-engine ref `59727691` completed at `0.296`,
 so neither passed the `0.531` promotion gate.
 Receipts live under `log/status/`.
