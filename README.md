@@ -67,8 +67,9 @@ later scored `0.512` (ref `59198715`). The overlay candidate ref `59213344`
 scored `0.513`; V525 code submission ref `59428796` then improved the verified
 account score to `0.520`. Linked analogues scored `0.509` and ICE+GL scored
 `0.505`. The current public leaderboard top is `0.591`; top-1 is not yet
-verified on this account. E1 multispectrum adjudication submission ref
-`59716466` is pending hidden scoring.
+verified on this account. The Iter17 reproduction submission ref `59728091`
+(source public `0.532`) is pending account scoring, alongside the E1
+multispectrum adjudication ref `59716466` and the three-engine ref `59727691`.
 Receipts live under `log/status/`.
 
 GitHub verification is enabled in `.github/workflows/verify.yml`; PRs #1–#52
