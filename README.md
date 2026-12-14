@@ -74,7 +74,8 @@ completed at `0.456` and the three-engine ref `59727691` completed at `0.296`,
 so neither passed the `0.531` promotion gate. The twelve-model rank 2–25
 candidate ref `59856122` completed at `0.532`, tying the promoted baseline;
 the static hybrid fallback ref `59870126` was rejected because its IDs did not
-match the hidden rerun.
+match the hidden rerun. The final account audit is rank `1,524`; the public
+leaderboard top remains `0.591`, so top-1 was not reached before the deadline.
 Receipts live under `log/status/`.
 
 GitHub verification is enabled in `.github/workflows/verify.yml`; the recent
