@@ -21,6 +21,8 @@
 | Fork526 V66AG + stratified analog candidate | `accelra/casmi26-fork526-candidate` v1 from `listenj/casmi26-fork526`; ref `59503373` | account-verified `0.526`, not promoted; source title `0.575` is unverified |
 | Fork531 neural rank-1 candidate | `accelra/casmi26-fork531-candidate` v1 from `listenj/casmi26-fork531`; ref `59506712` | account-verified `0.531`, promoted best account candidate |
 | Iter17 reproduction candidate | `accelra/casmi26-0532-repro-iter17` v1 from `dankuomu/casmi26-iter17mh4mass`; ref `59728091` | account-verified `0.532`, rank `1,370`; promoted best account candidate |
+| Twelve-model rank 2–25 candidate | `accelra/casmi26-twelve-model-r2-25-candidate` v1; ref `59856122` | account-verified `0.532`; ties baseline and is not promoted |
+| Static hybrid fallback probe | `accelra/casmi26-twelve-hybrid-0532-fallback` v4; ref `59870126` | Kaggle rejected hidden format because static IDs do not match hidden rerun IDs; not promoted |
 | E1 multispectrum adjudication candidate | `accelra/casmi26-e1-adjudication-541` v1; code submission ref `59716466` | account-verified `0.456`, below baseline; not promoted |
 | Three-engine synergy probe | `accelra/casmi26-three-engine-probe` v1; code submission ref `59727691` | account-verified `0.296`, below baseline; not promoted |
 | GitHub PR and merge | Recent PRs include the Iter17 receipt, promotion, and terminal score evidence; verify workflow passed | complete |

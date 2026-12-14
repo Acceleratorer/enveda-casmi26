@@ -71,7 +71,10 @@ verified on this account. The Iter17 reproduction submission ref `59728091`
 (source public `0.532`) completed at account score `0.532` and is now the
 promoted best account candidate (rank `1,370`). The E1 ref `59716466`
 completed at `0.456` and the three-engine ref `59727691` completed at `0.296`,
-so neither passed the `0.531` promotion gate.
+so neither passed the `0.531` promotion gate. The twelve-model rank 2–25
+candidate ref `59856122` completed at `0.532`, tying the promoted baseline;
+the static hybrid fallback ref `59870126` was rejected because its IDs did not
+match the hidden rerun.
 Receipts live under `log/status/`.
 
 GitHub verification is enabled in `.github/workflows/verify.yml`; the recent
