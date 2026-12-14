@@ -23,7 +23,7 @@
 | Iter17 reproduction candidate | `accelra/casmi26-0532-repro-iter17` v1 from `dankuomu/casmi26-iter17mh4mass`; ref `59728091` | account-verified `0.532`, rank `1,370`; promoted best account candidate |
 | E1 multispectrum adjudication candidate | `accelra/casmi26-e1-adjudication-541` v1; code submission ref `59716466` | account-verified `0.456`, below baseline; not promoted |
 | Three-engine synergy probe | `accelra/casmi26-three-engine-probe` v1; code submission ref `59727691` | account-verified `0.296`, below baseline; not promoted |
-| GitHub PR and merge | PRs #1–#59, including Iter17 receipt, promotion, and terminal score evidence; verify workflow passed | complete |
+| GitHub PR and merge | Recent PRs include the Iter17 receipt, promotion, and terminal score evidence; verify workflow passed | complete |
 
 ## Next experiments
 
