@@ -1,0 +1,19 @@
+{
+  "submission_ref": 59870126,
+  "kernel": "accelra/casmi26-twelve-hybrid-0532-fallback",
+  "kernel_version": 4,
+  "status": "COMPLETE",
+  "public_score": null,
+  "private_score": null,
+  "submitted_utc": "2026-12-14T13:43:59.887000Z",
+  "description": "Validated 400x25 twelve hybrid fallback artifact v4 internet off",
+  "accelerator": "CPU",
+  "tpu": false,
+  "local_artifact": ".tmp/twelve-hybrid-submission.csv",
+  "local_artifact_sha256": "7faaff0f0756d3be6641fe928eed665bf3403cae93bfa66b85ba180885106200",
+  "local_contract": "400 rows, 25 candidates per molecule; validator passed",
+  "promotion_gate": "promote only if terminal public score > 0.532",
+  "promotion": false,
+  "error": "Kaggle rejected code submission: notebook generated a submission file with incorrect format because static artifact molecule IDs do not match hidden rerun IDs.",
+  "note": "Retain only as a negative format probe; never promote."
+}
