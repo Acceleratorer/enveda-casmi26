@@ -23,7 +23,8 @@
 | Iter17 reproduction candidate | `accelra/casmi26-0532-repro-iter17` v1 from `dankuomu/casmi26-iter17mh4mass`; ref `59728091` | account-verified `0.532`, rank `1,370`; promoted best account candidate |
 | Twelve-model rank 2–25 candidate | `accelra/casmi26-twelve-model-r2-25-candidate` v1; ref `59856122` | account-verified `0.532`; ties baseline and is not promoted |
 | Static hybrid fallback probe | `accelra/casmi26-twelve-hybrid-0532-fallback` v4; ref `59870126` | Kaggle rejected hidden format because static IDs do not match hidden rerun IDs; not promoted |
-| Final account audit | Kaggle CLI audit on 2026-12-15: refs `59728091` and `59856122` both scored `0.532`; account rank `1,524`; deadline was 2026-12-14 23:59 UTC | best verified account result; top public `0.591` not reached |
+| Final account audit | Kaggle CLI audit on 2026-12-15: refs `59728091` and `59856122` both scored `0.532`; account rank `1,684`; deadline was 2026-12-14 23:59 UTC | best verified account result; current public `0.595` not reached |
+| k537 public repro | `accelra/casmi26-k537-popularity-repro` v1 from `faaizhussain/casmi26-lb-0-537-popularity-guarded-rank-1-swap` | smoke run completed (12 molecules); post-deadline code submission rejected, so no account score |
 | E1 multispectrum adjudication candidate | `accelra/casmi26-e1-adjudication-541` v1; code submission ref `59716466` | account-verified `0.456`, below baseline; not promoted |
 | Three-engine synergy probe | `accelra/casmi26-three-engine-probe` v1; code submission ref `59727691` | account-verified `0.296`, below baseline; not promoted |
 | GitHub PR and merge | Recent PRs include the Iter17 receipt, promotion, and terminal score evidence; verify workflow passed | complete |
