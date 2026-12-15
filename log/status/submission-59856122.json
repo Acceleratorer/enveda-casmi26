@@ -4,7 +4,7 @@
   "kernel_version": 1,
   "status": "COMPLETE",
   "public_score": 0.532,
-  "private_score": null,
+  "private_score": 0.37,
   "submitted_utc": "2026-12-14T08:21:14.707000Z",
   "description": "Twelve-model rank 2-25 candidate hidden rerun",
   "source_kernel": "mizeroluckygall/casmi26-twelve-model-rank-2-25-fusion",
@@ -18,6 +18,7 @@
   "promotion": false,
   "note": "Terminal score ties the promoted 0.532 Iter17 baseline; promotion gate requires a strict improvement, so retain ref 59728091 as promoted best.",
   "scored_utc": "2026-12-14T16:07:19Z",
-  "account_rank_snapshot": 1524,
-  "account_submission_count": 26
+  "account_rank_snapshot": 1684,
+  "account_submission_count": 26,
+  "final_audit_utc": "2026-12-15T14:00:00Z"
 }

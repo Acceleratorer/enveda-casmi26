@@ -4,7 +4,7 @@
   "kernel_version": 1,
   "status": "COMPLETE",
   "public_score": 0.532,
-  "private_score": null,
+  "private_score": 0.37,
   "scored_utc": "2026-12-12T13:09:36Z",
   "description": "Verified public 0.532 Iter17 reproduction hidden rerun",
   "submitted_utc": "2026-12-12T02:09:55.720Z",
@@ -17,10 +17,11 @@
   "local_artifact": ".tmp/ml-submission/submission.csv",
   "local_artifact_sha256": "4B3DDCCBC74B00E79155AA00D3339FF869EF6345E00A33D002D6534C21E27B61",
   "promotion_gate": "promote only if terminal public score > 0.531",
-  "account_rank_snapshot": 1370,
+  "account_rank_snapshot": 1684,
   "account_submission_count": 24,
   "leaderboard_snapshot": "kaggle competitions leaderboard --public --download (2026-12-12)",
   "account_verified": true,
   "promotion": "PROMOTED_BEST_ACCOUNT",
-  "note": "Terminal score improves the 0.531 account baseline by 0.001"
+  "note": "Terminal score improves the 0.531 account baseline by 0.001",
+  "final_audit_utc": "2026-12-15T14:00:00Z"
 }

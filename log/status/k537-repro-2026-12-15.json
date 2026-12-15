@@ -1,0 +1,19 @@
+{
+  "kernel": "accelra/casmi26-k537-popularity-repro",
+  "kernel_version": 1,
+  "source_kernel": "faaizhussain/casmi26-lb-0-537-popularity-guarded-rank-1-swap",
+  "source_public_score": 0.537,
+  "kernel_status": "COMPLETE",
+  "run_mode": "smoke",
+  "processed_molecules": 12,
+  "output_rows": 400,
+  "proof_sha256": "27ff832cae7bbf1b5192699224b309860332d3f075787481215d46f71a8d5821",
+  "submission_attempt": {
+    "status": "REJECTED",
+    "http_status": 400,
+    "reason": "Competition final deadline had passed before the code submission was created",
+    "utc": "2026-12-15T14:30:00Z"
+  },
+  "promotion": false,
+  "note": "The public 0.537 notebook reproduced its smoke run, but no hidden rerun or score was available after the 2026-12-14 23:59 UTC final deadline. The verified account best remains ref 59728091 at public 0.532."
+}
